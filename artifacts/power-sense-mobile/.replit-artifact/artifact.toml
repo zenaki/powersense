@@ -1,0 +1,27 @@
+kind = "mobile"
+previewPath = "/power-sense-mobile/"
+title = "PowerSense"
+version = "1.0.0"
+id = "artifacts/power-sense-mobile"
+router = "expo-domain"
+
+[[integratedSkills]]
+name = "expo"
+version = "1.0.0"
+
+[[services]]
+ensurePreviewReachable = "/status"
+name = "expo"
+paths = [ "/power-sense-mobile/" ]
+localPort = 20248
+
+[services.development]
+run = "pnpm --filter @workspace/power-sense-mobile run dev"
+
+[services.production]
+build = [ "pnpm", "--filter", "@workspace/power-sense-mobile", "run", "build" ]
+run = [ "pnpm", "--filter", "@workspace/power-sense-mobile", "run", "serve" ]
+
+[services.env]
+PORT = "20248"
+BASE_PATH = "/power-sense-mobile/"

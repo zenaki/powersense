@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- macOS: App Sandbox required for Mac App Store distribution.
+         IOKit battery access (read-only) works within the sandbox.
+         If powermetrics is needed, distribute outside the App Store
+         (Direct Distribution) and remove com.apple.security.app-sandbox. -->
+    <key>com.apple.security.app-sandbox</key>
+    <true/>
+    <!-- macOS: outgoing network access (disabled; app is fully local) -->
+    <key>com.apple.security.network.client</key>
+    <false/>
+    <!-- macOS: local + time-sensitive notifications for battery alerts -->
+    <key>com.apple.developer.usernotifications.time-sensitive</key>
+    <true/>
+</dict>
+</plist>

@@ -1,0 +1,46 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <key>CFBundleName</key>
+    <string>PowerSense</string>
+    <key>CFBundleDisplayName</key>
+    <string>PowerSense</string>
+    <key>CFBundleIdentifier</key>
+    <string>com.yourteam.powersense</string>
+    <key>CFBundleVersion</key>
+    <string>1</string>
+    <key>CFBundleShortVersionString</key>
+    <string>1.0.0</string>
+    <key>CFBundleExecutable</key>
+    <string>$(EXECUTABLE_NAME)</string>
+    <key>CFBundlePackageType</key>
+    <string>$(PRODUCT_BUNDLE_PACKAGE_TYPE)</string>
+    <key>UIRequiresFullScreen</key>
+    <false/>
+    <key>NSBatteryUsageDescription</key>
+    <string>PowerSense needs battery access to monitor charging status and power consumption.</string>
+    <!-- iOS Background Modes -->
+    <key>UIBackgroundModes</key>
+    <array>
+        <string>fetch</string>
+        <string>processing</string>
+    </array>
+    <!-- Background Task Identifiers (iOS) -->
+    <key>BGTaskSchedulerPermittedIdentifiers</key>
+    <array>
+        <string>com.powersense.battery-refresh</string>
+    </array>
+    <!-- Appearance -->
+    <key>UIUserInterfaceStyle</key>
+    <string>Dark</string>
+    <key>LSApplicationCategoryType</key>
+    <string>public.app-category.utilities</string>
+    <!-- Launch Screen (iOS) -->
+    <key>UILaunchScreen</key>
+    <dict>
+        <key>UIColorName</key>
+        <string>LaunchScreenBackground</string>
+    </dict>
+</dict>
+</plist>

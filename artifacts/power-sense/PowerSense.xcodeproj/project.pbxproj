@@ -1,0 +1,458 @@
+// !$*UTF8*$!
+{
+        archiveVersion = 1;
+        classes = {
+        };
+        objectVersion = 56;
+        objects = {
+
+/* Begin PBXBuildFile section */
+                AA01 /* PowerSenseApp.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA01 /* PowerSenseApp.swift */; };
+                AA02 /* AppDelegate.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA02 /* AppDelegate.swift */; };
+                AA03 /* BatterySnapshot.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA03 /* BatterySnapshot.swift */; };
+                AA04 /* PersistenceController.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA04 /* PersistenceController.swift */; };
+                AA05 /* BatteryViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA05 /* BatteryViewModel.swift */; };
+                AA06 /* PowerViewModel.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA06 /* PowerViewModel.swift */; };
+                AA07 /* BatteryServiceProtocol.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA07 /* BatteryServiceProtocol.swift */; };
+                AA08 /* AlertService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA08 /* AlertService.swift */; };
+                AA09 /* iOSBatteryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA09 /* iOSBatteryService.swift */; };
+                AA10 /* macOSBatteryService.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA10 /* macOSBatteryService.swift */; };
+                AA11 /* BatteryGaugeView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA11 /* BatteryGaugeView.swift */; };
+                AA12 /* BatteryHistoryChartView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA12 /* BatteryHistoryChartView.swift */; };
+                AA13 /* iOSContentView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA13 /* iOSContentView.swift */; };
+                AA14 /* macOSRootView.swift in Sources */ = {isa = PBXBuildFile; fileRef = FA14 /* macOSRootView.swift */; };
+                AA15 /* PowerSense.xcdatamodeld in Sources */ = {isa = PBXBuildFile; fileRef = FA15 /* PowerSense.xcdatamodeld */; };
+                AA16 /* Assets.xcassets in Resources */ = {isa = PBXBuildFile; fileRef = FA16 /* Assets.xcassets */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXFileReference section */
+                FA01 /* PowerSenseApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowerSenseApp.swift; sourceTree = "<group>"; };
+                FA02 /* AppDelegate.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AppDelegate.swift; sourceTree = "<group>"; };
+                FA03 /* BatterySnapshot.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatterySnapshot.swift; sourceTree = "<group>"; };
+                FA04 /* PersistenceController.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PersistenceController.swift; sourceTree = "<group>"; };
+                FA05 /* BatteryViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryViewModel.swift; sourceTree = "<group>"; };
+                FA06 /* PowerViewModel.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = PowerViewModel.swift; sourceTree = "<group>"; };
+                FA07 /* BatteryServiceProtocol.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryServiceProtocol.swift; sourceTree = "<group>"; };
+                FA08 /* AlertService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = AlertService.swift; sourceTree = "<group>"; };
+                FA09 /* iOSBatteryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iOSBatteryService.swift; sourceTree = "<group>"; };
+                FA10 /* macOSBatteryService.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = macOSBatteryService.swift; sourceTree = "<group>"; };
+                FA11 /* BatteryGaugeView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryGaugeView.swift; sourceTree = "<group>"; };
+                FA12 /* BatteryHistoryChartView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = BatteryHistoryChartView.swift; sourceTree = "<group>"; };
+                FA13 /* iOSContentView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = iOSContentView.swift; sourceTree = "<group>"; };
+                FA14 /* macOSRootView.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = macOSRootView.swift; sourceTree = "<group>"; };
+                FA15 /* PowerSense.xcdatamodeld */ = {isa = PBXFileReference; lastKnownFileType = wrapper.xcdatamodel; path = PowerSense.xcdatamodeld; sourceTree = "<group>"; };
+                FA16 /* Assets.xcassets */ = {isa = PBXFileReference; lastKnownFileType = folder.assetcatalog; path = Assets.xcassets; sourceTree = "<group>"; };
+                FA17 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+                FA18 /* PowerSense-iOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "PowerSense-iOS.entitlements"; sourceTree = "<group>"; };
+                FA19 /* PowerSense-macOS.entitlements */ = {isa = PBXFileReference; lastKnownFileType = text.plist.entitlements; path = "PowerSense-macOS.entitlements"; sourceTree = "<group>"; };
+                FAPROD /* PowerSense.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = PowerSense.app; sourceTree = BUILT_PRODUCTS_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFrameworksBuildPhase section */
+                FBFWK /* Frameworks */ = {
+                        isa = PBXFrameworksBuildPhase;
+                        buildActionMask = 2147483647;
+                        files = (
+                        );
+                        runOnlyForDeploymentPostprocessing = 0;
+                };
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+                FGROOT /* = */ = {
+                        isa = PBXGroup;
+                        children = (
+                                FGSRC /* PowerSense */,
+                                FGPROD /* Products */,
+                        );
+                        sourceTree = "<group>";
+                };
+                FGPROD /* Products */ = {
+                        isa = PBXGroup;
+                        children = (
+                                FAPROD /* PowerSense.app */,
+                        );
+                        name = Products;
+                        sourceTree = "<group>";
+                };
+                FGSRC /* PowerSense */ = {
+                        isa = PBXGroup;
+                        children = (
+                                FA01 /* PowerSenseApp.swift */,
+                                FA02 /* AppDelegate.swift */,
+                                FGMODELS /* Models */,
+                                FGVM /* ViewModels */,
+                                FGVIEWS /* Views */,
+                                FGSVC /* Services */,
+                                FGPERS /* Persistence */,
+                                FGRES /* Resources */,
+                        );
+                        path = PowerSense;
+                        sourceTree = "<group>";
+                };
+                FGMODELS /* Models */ = {
+                        isa = PBXGroup;
+                        children = (
+                                FA03 /* BatterySnapshot.swift */,
+                        );
+                        path = Models;
+                        sourceTree = "<group>";
+                };
+                FGVM /* ViewModels */ = {
+                        isa = PBXGroup;
+                        children = (
+                                FA05 /* BatteryViewModel.swift */,
+                                FA06 /* PowerViewModel.swift */,
+                        );
+                        path = ViewModels;
+                        sourceTree = "<group>";
+                };
+                FGVIEWS /* Views */ = {
+                        isa = PBXGroup;
+                        children = (
+                                FGSHARED /* Shared */,
+                                FGIOS /* iOS */,
+                                FGMAC /* macOS */,
+                        );
+                        path = Views;
+                        sourceTree = "<group>";
+                };
+                FGSHARED /* Shared */ = {
+                        isa = PBXGroup;
+                        children = (
+                                FA11 /* BatteryGaugeView.swift */,
+                                FA12 /* BatteryHistoryChartView.swift */,
+                        );
+                        path = Shared;
+                        sourceTree = "<group>";
+                };
+                FGIOS /* iOS */ = {
+                        isa = PBXGroup;
+                        children = (
+                                FA13 /* iOSContentView.swift */,
+                        );
+                        path = iOS;
+                        sourceTree = "<group>";
+                };
+                FGMAC /* macOS */ = {
+                        isa = PBXGroup;
+                        children = (
+                                FA14 /* macOSRootView.swift */,
+                        );
+                        path = macOS;
+                        sourceTree = "<group>";
+                };
+                FGSVC /* Services */ = {
+                        isa = PBXGroup;
+                        children = (
+                                FGSVCSHR /* Shared */,
+                                FGSVCIO /* iOS */,
+                                FGSVCMAC /* macOS */,
+                        );
+                        path = Services;
+                        sourceTree = "<group>";
+                };
+                FGSVCSHR /* Shared */ = {
+                        isa = PBXGroup;
+                        children = (
+                                FA07 /* BatteryServiceProtocol.swift */,
+                                FA08 /* AlertService.swift */,
+                        );
+                        path = Shared;
+                        sourceTree = "<group>";
+                };
+                FGSVCIO /* iOS */ = {
+                        isa = PBXGroup;
+                        children = (
+                                FA09 /* iOSBatteryService.swift */,
+                        );
+                        path = iOS;
+                        sourceTree = "<group>";
+                };
+                FGSVCMAC /* macOS */ = {
+                        isa = PBXGroup;
+                        children = (
+                                FA10 /* macOSBatteryService.swift */,
+                        );
+                        path = macOS;
+                        sourceTree = "<group>";
+                };
+                FGPERS /* Persistence */ = {
+                        isa = PBXGroup;
+                        children = (
+                                FA04 /* PersistenceController.swift */,
+                                FA15 /* PowerSense.xcdatamodeld */,
+                        );
+                        path = Persistence;
+                        sourceTree = "<group>";
+                };
+                FGRES /* Resources */ = {
+                        isa = PBXGroup;
+                        children = (
+                                FA16 /* Assets.xcassets */,
+                                FA17 /* Info.plist */,
+                                FA18 /* PowerSense-iOS.entitlements */,
+                                FA19 /* PowerSense-macOS.entitlements */,
+                        );
+                        path = Resources;
+                        sourceTree = "<group>";
+                };
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+                FBTGT /* PowerSense */ = {
+                        isa = PBXNativeTarget;
+                        buildConfigurationList = FBCFGLIST /* Build configuration list for PBXNativeTarget "PowerSense" */;
+                        buildPhases = (
+                                FBSRC /* Sources */,
+                                FBFWK /* Frameworks */,
+                                FBRES /* Resources */,
+                        );
+                        buildRules = (
+                        );
+                        dependencies = (
+                        );
+                        name = PowerSense;
+                        productName = PowerSense;
+                        productReference = FAPROD /* PowerSense.app */;
+                        productType = "com.apple.product-type.application";
+                };
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+                FBPROJ /* Project object */ = {
+                        isa = PBXProject;
+                        attributes = {
+                                BuildIndependentTargetsInParallel = 1;
+                                LastSwiftUpdateCheck = 1540;
+                                LastUpgradeCheck = 1540;
+                                TargetAttributes = {
+                                        FBTGT = {
+                                                CreatedOnToolsVersion = 15.4;
+                                        };
+                                };
+                        };
+                        buildConfigurationList = FBCFGLISTPROJ /* Build configuration list for PBXProject "PowerSense" */;
+                        compatibilityVersion = "Xcode 14.0";
+                        developmentRegion = en;
+                        hasScannedForEncodings = 0;
+                        knownRegions = (
+                                en,
+                                Base,
+                        );
+                        mainGroup = FGROOT;
+                        productRefGroup = FGPROD /* Products */;
+                        projectDirPath = "";
+                        projectRoot = "";
+                        targets = (
+                                FBTGT /* PowerSense */,
+                        );
+                };
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+                FBRES /* Resources */ = {
+                        isa = PBXResourcesBuildPhase;
+                        buildActionMask = 2147483647;
+                        files = (
+                                AA16 /* Assets.xcassets in Resources */,
+                        );
+                        runOnlyForDeploymentPostprocessing = 0;
+                };
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+                FBSRC /* Sources */ = {
+                        isa = PBXSourcesBuildPhase;
+                        buildActionMask = 2147483647;
+                        files = (
+                                AA01 /* PowerSenseApp.swift in Sources */,
+                                AA02 /* AppDelegate.swift in Sources */,
+                                AA03 /* BatterySnapshot.swift in Sources */,
+                                AA04 /* PersistenceController.swift in Sources */,
+                                AA05 /* BatteryViewModel.swift in Sources */,
+                                AA06 /* PowerViewModel.swift in Sources */,
+                                AA07 /* BatteryServiceProtocol.swift in Sources */,
+                                AA08 /* AlertService.swift in Sources */,
+                                AA09 /* iOSBatteryService.swift in Sources */,
+                                AA10 /* macOSBatteryService.swift in Sources */,
+                                AA11 /* BatteryGaugeView.swift in Sources */,
+                                AA12 /* BatteryHistoryChartView.swift in Sources */,
+                                AA13 /* iOSContentView.swift in Sources */,
+                                AA14 /* macOSRootView.swift in Sources */,
+                                AA15 /* PowerSense.xcdatamodeld in Sources */,
+                        );
+                        runOnlyForDeploymentPostprocessing = 0;
+                };
+/* End PBXSourcesBuildPhase section */
+
+/* Begin XCBuildConfiguration section */
+                FBCFGDEBUG /* Debug */ = {
+                        isa = XCBuildConfiguration;
+                        buildSettings = {
+                                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                                ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+                                "CODE_SIGN_ENTITLEMENTS[sdk=iphoneos*]" = PowerSense/Resources/PowerSense-iOS.entitlements;
+                                "CODE_SIGN_ENTITLEMENTS[sdk=iphonesimulator*]" = PowerSense/Resources/PowerSense-iOS.entitlements;
+                                "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = PowerSense/Resources/PowerSense-macOS.entitlements;
+                                CODE_SIGN_STYLE = Automatic;
+                                CURRENT_PROJECT_VERSION = 1;
+                                DEVELOPMENT_TEAM = "";
+                                GENERATE_INFOPLIST_FILE = NO;
+                                INFOPLIST_FILE = PowerSense/Resources/Info.plist;
+                                IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+                                MACOSX_DEPLOYMENT_TARGET = 14.0;
+                                MARKETING_VERSION = 1.0.0;
+                                PRODUCT_BUNDLE_IDENTIFIER = com.yourteam.powersense;
+                                PRODUCT_NAME = "$(TARGET_NAME)";
+                                SUPPORTED_PLATFORMS = "iphonesimulator iphoneos macosx";
+                                SUPPORTS_MACCATALYST = NO;
+                                SWIFT_EMIT_LOC_STRINGS = YES;
+                                SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+                                SWIFT_VERSION = 5.10;
+                                TARGETED_DEVICE_FAMILY = "1,2";
+                        };
+                        name = Debug;
+                };
+                FBCFGRELEASE /* Release */ = {
+                        isa = XCBuildConfiguration;
+                        buildSettings = {
+                                ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+                                ASSETCATALOG_COMPILER_GLOBAL_ACCENT_COLOR_NAME = AccentColor;
+                                "CODE_SIGN_ENTITLEMENTS[sdk=iphoneos*]" = PowerSense/Resources/PowerSense-iOS.entitlements;
+                                "CODE_SIGN_ENTITLEMENTS[sdk=iphonesimulator*]" = PowerSense/Resources/PowerSense-iOS.entitlements;
+                                "CODE_SIGN_ENTITLEMENTS[sdk=macosx*]" = PowerSense/Resources/PowerSense-macOS.entitlements;
+                                CODE_SIGN_STYLE = Automatic;
+                                CURRENT_PROJECT_VERSION = 1;
+                                DEVELOPMENT_TEAM = "";
+                                GENERATE_INFOPLIST_FILE = NO;
+                                INFOPLIST_FILE = PowerSense/Resources/Info.plist;
+                                IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+                                MACOSX_DEPLOYMENT_TARGET = 14.0;
+                                MARKETING_VERSION = 1.0.0;
+                                PRODUCT_BUNDLE_IDENTIFIER = com.yourteam.powersense;
+                                PRODUCT_NAME = "$(TARGET_NAME)";
+                                SUPPORTED_PLATFORMS = "iphonesimulator iphoneos macosx";
+                                SUPPORTS_MACCATALYST = NO;
+                                SWIFT_EMIT_LOC_STRINGS = YES;
+                                SWIFT_OPTIMIZATION_LEVEL = "-O";
+                                SWIFT_VERSION = 5.10;
+                                TARGETED_DEVICE_FAMILY = "1,2";
+                        };
+                        name = Release;
+                };
+                FBCFGPROJDEBUG /* Debug */ = {
+                        isa = XCBuildConfiguration;
+                        buildSettings = {
+                                ALWAYS_SEARCH_USER_PATHS = NO;
+                                CLANG_ANALYZER_NONNULL = YES;
+                                CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+                                CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+                                CLANG_ENABLE_MODULES = YES;
+                                CLANG_ENABLE_OBJC_ARC = YES;
+                                CLANG_ENABLE_OBJC_WEAK = YES;
+                                CLANG_WARN_BLOCK_CAPTURE_AUTORELEASING = YES;
+                                CLANG_WARN_BOOL_CONVERSION = YES;
+                                CLANG_WARN_COMMA = YES;
+                                CLANG_WARN_CONSTANT_CONVERSION = YES;
+                                CLANG_WARN_DEPRECATED_OBJC_IMPLEMENTATIONS = YES;
+                                CLANG_WARN_DIRECT_OBJC_ISA_USAGE = YES_ERROR;
+                                CLANG_WARN_DOCUMENTATION_COMMENTS = YES;
+                                CLANG_WARN_EMPTY_BODY = YES;
+                                CLANG_WARN_ENUM_CONVERSION = YES;
+                                CLANG_WARN_INFINITE_RECURSION = YES;
+                                CLANG_WARN_INT_CONVERSION = YES;
+                                CLANG_WARN_NON_LITERAL_NULL_CONVERSION = YES;
+                                CLANG_WARN_OBJC_IMPLICIT_RETAIN_SELF = YES;
+                                CLANG_WARN_OBJC_LITERAL_CONVERSION = YES;
+                                CLANG_WARN_OBJC_ROOT_CLASS = YES_ERROR;
+                                CLANG_WARN_QUOTED_INCLUDE_IN_FRAMEWORK_HEADER = YES;
+                                CLANG_WARN_RANGE_LOOP_ANALYSIS = YES;
+                                CLANG_WARN_STRICT_PROTOTYPES = YES;
+                                CLANG_WARN_SUSPICIOUS_MOVE = YES;
+                                CLANG_WARN_UNGUARDED_AVAILABILITY = YES_AGGRESSIVE;
+                                CLANG_WARN_UNREACHABLE_CODE = YES;
+                                CLANG_WARN__DUPLICATE_METHOD_MATCH = YES;
+                                COPY_PHASE_STRIP = NO;
+                                DEBUG_INFORMATION_FORMAT = dwarf;
+                                ENABLE_STRICT_OBJC_MSGSEND = YES;
+                                ENABLE_TESTABILITY = YES;
+                                ENABLE_USER_SCRIPT_SANDBOXING = YES;
+                                GCC_C_LANGUAGE_STANDARD = gnu17;
+                                GCC_DYNAMIC_NO_PIC = NO;
+                                GCC_NO_COMMON_BLOCKS = YES;
+                                GCC_OPTIMIZATION_LEVEL = 0;
+                                GCC_PREPROCESSOR_DEFINITIONS = (
+                                        "DEBUG=1",
+                                        "$(inherited)",
+                                );
+                                GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+                                GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+                                GCC_WARN_UNDECLARED_SELECTOR = YES;
+                                GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+                                GCC_WARN_UNUSED_FUNCTION = YES;
+                                GCC_WARN_UNUSED_VARIABLE = YES;
+                                LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+                                MTL_ENABLE_DEBUG_INFO = INCLUDE_SOURCE;
+                                MTL_FAST_MATH = YES;
+                                ONLY_ACTIVE_ARCH = YES;
+                                SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG;
+                        };
+                        name = Debug;
+                };
+                FBCFGPROJRELEASE /* Release */ = {
+                        isa = XCBuildConfiguration;
+                        buildSettings = {
+                                ALWAYS_SEARCH_USER_PATHS = NO;
+                                CLANG_ANALYZER_NONNULL = YES;
+                                CLANG_ANALYZER_NUMBER_OBJECT_CONVERSION = YES_AGGRESSIVE;
+                                CLANG_CXX_LANGUAGE_STANDARD = "gnu++20";
+                                CLANG_ENABLE_MODULES = YES;
+                                CLANG_ENABLE_OBJC_ARC = YES;
+                                CLANG_ENABLE_OBJC_WEAK = YES;
+                                COPY_PHASE_STRIP = NO;
+                                DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+                                ENABLE_NS_ASSERTIONS = NO;
+                                ENABLE_STRICT_OBJC_MSGSEND = YES;
+                                ENABLE_USER_SCRIPT_SANDBOXING = YES;
+                                GCC_C_LANGUAGE_STANDARD = gnu17;
+                                GCC_NO_COMMON_BLOCKS = YES;
+                                GCC_WARN_64_TO_32_BIT_CONVERSION = YES;
+                                GCC_WARN_ABOUT_RETURN_TYPE = YES_ERROR;
+                                GCC_WARN_UNDECLARED_SELECTOR = YES;
+                                GCC_WARN_UNINITIALIZED_AUTOS = YES_AGGRESSIVE;
+                                GCC_WARN_UNUSED_FUNCTION = YES;
+                                GCC_WARN_UNUSED_VARIABLE = YES;
+                                LOCALIZATION_PREFERS_STRING_CATALOGS = YES;
+                                MTL_FAST_MATH = YES;
+                                SWIFT_COMPILATION_MODE = wholemodule;
+                                VALIDATE_PRODUCT = YES;
+                        };
+                        name = Release;
+                };
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+                FBCFGLIST /* Build configuration list for PBXNativeTarget "PowerSense" */ = {
+                        isa = XCConfigurationList;
+                        buildConfigurations = (
+                                FBCFGDEBUG /* Debug */,
+                                FBCFGRELEASE /* Release */,
+                        );
+                        defaultConfigurationIsVisible = 0;
+                        defaultConfigurationName = Release;
+                };
+                FBCFGLISTPROJ /* Build configuration list for PBXProject "PowerSense" */ = {
+                        isa = XCConfigurationList;
+                        buildConfigurations = (
+                                FBCFGPROJDEBUG /* Debug */,
+                                FBCFGPROJRELEASE /* Release */,
+                        );
+                        defaultConfigurationIsVisible = 0;
+                        defaultConfigurationName = Release;
+                };
+/* End XCConfigurationList section */
+
+        };
+        rootObject = FBPROJ /* Project object */;
+}

@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+    <!-- iOS: background app refresh for battery monitoring snapshots.
+         The BGTaskScheduler requires each task identifier to be declared
+         in the Info.plist key "Permitted background task scheduler identifiers"
+         AND in the app entitlements under the key below. -->
+    <key>com.apple.developer.background-task-scheduler-identifiers</key>
+    <array>
+        <string>com.powersense.battery-refresh</string>
+    </array>
+    <!-- iOS: local + time-sensitive notifications for battery alerts -->
+    <key>com.apple.developer.usernotifications.time-sensitive</key>
+    <true/>
+</dict>
+</plist>
